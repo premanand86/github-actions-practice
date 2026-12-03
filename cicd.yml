@@ -22,5 +22,5 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Deploying on the machine
+      - name: Deploying on the machinee
         run: echo "Deploying the code"
