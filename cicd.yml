@@ -1,7 +1,7 @@
 name: CICD
 
 on:
-  workflow_despatch:
+  workflow_dispatch:
 
 jobs:
   code:
